@@ -1,1 +1,19 @@
 ## Sprint 1 meeting minutes
+
+### Jan 14, 2020
+- First meeting
+- Everyone should have Zenhub install and try out the environment
+- Task distribution for the user stories 
+- Clarification on tasks and what we want to carry out in the scope of the project
+
+### Jan 15, 2020
+- Distribution of tasks on Github/Zenhub
+- Went over the user stories and assigned points/ and determined which tasks to take for sprint 1 and backlog/sprint 2 organization 
+
+### Jan 21, 2020
+- Discussed task distribution for those who did not make the previous meeting
+- Google-Api integration, members should each get activate their own API keys (instructions in Wiki)
+
+
+### Jan 22, 2020
+* https://docs.google.com/document/d/1xTEJvRx5hJz-1KE-ficJ9Fz5VUFwDQ8VzOXkuABeRok/edit?usp=sharing
