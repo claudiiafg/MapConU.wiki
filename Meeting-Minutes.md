@@ -17,3 +17,10 @@
 
 ### Jan 22, 2020
 * https://docs.google.com/document/d/1xTEJvRx5hJz-1KE-ficJ9Fz5VUFwDQ8VzOXkuABeRok/edit?usp=sharing
+
+
+### Jan 28, 2020
+* https://docs.google.com/document/d/1cnQrflE7hsueVWY4Ttu4iZcmmsGwXU3gWad8ccos19Y/edit?usp=sharing
+
+### Jan 29, 2020
+* https://docs.google.com/document/d/18bOUIfpU1VGOqCQ4FJ6iyhXxhXSBP4ERMZZvi0Ka2L0/edit?usp=sharing
