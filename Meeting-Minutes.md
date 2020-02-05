@@ -24,3 +24,9 @@
 
 ### Jan 29, 2020
 * https://docs.google.com/document/d/18bOUIfpU1VGOqCQ4FJ6iyhXxhXSBP4ERMZZvi0Ka2L0/edit?usp=sharing
+
+### Feb 4, 2020
+* https://docs.google.com/document/d/1xG7nPCfcsRlL6oZ9I7vUeYuqQLqF1BgjA8gus792jDk/edit?usp=sharing
+
+### Feb 5, 2020
+* 
