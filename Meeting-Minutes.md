@@ -30,3 +30,9 @@
 
 ### Feb 5, 2020
 * https://docs.google.com/document/d/1Qn2mo6KQmivtHreXEAmRhJIB2jHT-BFj2Oo_OOqQZ9o/edit?usp=sharing
+
+### Feb 11, 2020
+* https://docs.google.com/document/d/13e3jPtcizX8_B-LCw5rsKwZCeKm63e_5CwH0brAAoIU/edit?usp=sharing
+
+### Feb 12, 2020
+* https://docs.google.com/document/d/1PuAwWiwk4zJPhXETDxtYuz1Nyr51BlG7d2gS-YG6E2s/edit?usp=sharing
