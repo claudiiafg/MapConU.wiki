@@ -36,3 +36,9 @@
 
 ### Feb 12, 2020
 * https://docs.google.com/document/d/1PuAwWiwk4zJPhXETDxtYuz1Nyr51BlG7d2gS-YG6E2s/edit?usp=sharing
+
+### Feb 18, 2020
+* Cancelled 
+
+### Feb 19, 2020
+* https://docs.google.com/document/d/1kkAfIZc2eyzejK1_KkUO4jYe5uWx3AANf0l3eaqfut4/edit?usp=sharing
