@@ -42,3 +42,27 @@
 
 ### Feb 19, 2020
 * https://docs.google.com/document/d/1kkAfIZc2eyzejK1_KkUO4jYe5uWx3AANf0l3eaqfut4/edit?usp=sharing
+
+### Feb 19, 2020 Professor Meeting 1
+* https://docs.google.com/document/d/1SBLcrnVgBB-bB3Z2VcbvsgWAJBQFwXOQ9-dCilInGgk/edit?usp=sharing
+
+### Feb 25, 2020
+* https://drive.google.com/open?id=1XkI9Qjn1cK1seL3DdBFHKXHMlEODLnRC_eQWvW0GRJ4
+
+### Mar 2, 2020 Client Meeting
+* https://drive.google.com/open?id=16jgYZV6iyMWSJdSgBFWvkhdqj-C1Au_uyX6tzA7tXE8
+
+### Mar 3, 2020
+* https://drive.google.com/open?id=1F8rlncWelRRVTBBLclucJc1GISfzAVMvor_8VrTkqyA
+
+### Mar 4, 2020
+* https://drive.google.com/open?id=1KlvmRBtsW6wSD4U3prS91RY6Ccjj3IavAlse0FU3OOw
+
+### Mar 10, 2020
+* https://drive.google.com/open?id=1gc7PSDqMzBiSYE_RL_KZf7RHH6B3UdQPBAEoW0rlVdA
+
+### Mar 11, 2020 
+* Cancelled 
+
+### Mar 11, 2020 Professor Meeting 2
+* https://drive.google.com/open?id=15UO4GjjKxFzIJbG2CNC4Qk-HnwW-tSC8TJVfpo51CG8
