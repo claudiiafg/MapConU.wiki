@@ -66,3 +66,9 @@
 
 ### Mar 11, 2020 Professor Meeting 2
 * https://drive.google.com/open?id=15UO4GjjKxFzIJbG2CNC4Qk-HnwW-tSC8TJVfpo51CG8
+
+### Mar 17, 2020 
+* Cancelled
+
+### Mar 18, 2020 
+* https://drive.google.com/open?id=1mbnF4l3HxYxuQkL21q85_XowQTsB3MfiO9LibWlYjsg
