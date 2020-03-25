@@ -74,4 +74,4 @@
 * https://drive.google.com/open?id=1mbnF4l3HxYxuQkL21q85_XowQTsB3MfiO9LibWlYjsg
 
 ### Mar 25, 2020
-* https://docs.google.com/document/d/1qX5QBVo2fH3SJhvT9z4hnEI_eHCwbGvS6xNxiZtUko0/edit
+* https://drive.google.com/open?id=1qX5QBVo2fH3SJhvT9z4hnEI_eHCwbGvS6xNxiZtUko0
